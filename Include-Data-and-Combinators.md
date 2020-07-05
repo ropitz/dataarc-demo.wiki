@@ -1,4 +1,3 @@
-# Include your data and mappings
 
 > Note: This procedure is meant to aid the incorporation of data into the set of Jupyter Notebooks that are supported for mapping ventures. The data included via this procedure will not be uploaded to the main DataARC catalog for dissemination on the AR platform.
 

@@ -41,14 +41,14 @@ These instructions will allow you to directly edit a comma-separated values (CSV
 
 4. Scroll to the bottom of the file
 5. Add a new line with data filled in for each of the fields in the file separated by a comma. The fields are in order as follows:
-> ID - A random numeric identifier for your combinator. Actual number and duplicates do not matter.
-> COMB - A short string naming your combinator
-> User - Your name
-> Data - The name of the data set
-> Descrip - A sentence or two to describe how the data set relates to the concepts used in this combinator.
-> Cite - Any literature citations available as reference to this combination of data and concepts.
-> Query - This section may contain a query string for database querying purposes. It is not used for visualization purposes, so there is no need to include it here.
-> Topics - a list of topics 
+    > ID - A random numeric identifier for your combinator. Actual number and duplicates do not matter. \
+    > COMB - A short string naming your combinator \
+    > User - Your name \
+    > Data - The name of the data set \
+    > Descrip - A sentence or two to describe how the data set relates to the concepts used in this combinator. \
+    > Cite - Any literature citations available as reference to this combination of data and concepts. \
+    > Query - This section may contain a query string for database querying purposes. It is not used for visualization purposes, so there is no need to include it here. \
+    > Topics - a list of topics  \
 
 6. Save your changes. Add a short description as a commit message and (optionally) write a short description of the modification you included to the boxes at the bottom of the screen.
 7. Click **Commit changes** to save.
@@ -64,14 +64,14 @@ These instructions will guide you through the process of editing a comma-separat
 3. Once your download is complete, **unzip it**. Most computers do this for you when you double click a zipped file to open it.
 Find the **experiments-master >> data >> dataarc_combinators.csv** file and open it with your favorite CSV editor (Google Sheets, Microsoft Excel, Numbers, or similar).
 4. Add a new row(s) of data filled in for each of the columns in the spreadsheet. The columns include:
-> ID - A numeric identifier for your combinator. 
-> COMB - A short string naming your combinator
-> User - Your name
-> Data - The name of the data set
-> Descrip - A sentence or two to describe how the data set relates to the concepts used in this combinator.
-> Cite - Any literature citations available as reference to this combination of data and concepts.
-> Query - This section may contain a query string for database querying purposes. It is not used for visualization purposes, so there is no need to include it here.
-> Topics - a list of topics
+    > ID - A numeric identifier for your combinator. \
+    > COMB - A short string naming your combinator \
+    > User - Your name \
+    > Data - The name of the data set \
+    > Descrip - A sentence or two to describe how the data set relates to the concepts used in this combinator. \
+    > Cite - Any literature citations available as reference to this combination of data and concepts. \
+    > Query - This section may contain a query string for database querying purposes. It is not used for visualization purposes, so there is no need to include it here. \
+    > Topics - a list of topics 
 5. Save the file.
 6. Upload it to your fork following the steps in the Section Upload a File.
 

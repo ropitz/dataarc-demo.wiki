@@ -10,7 +10,7 @@
 
 **GitHub** - A web-based hosting service for Git repositories.
 
-**JN** - Jupyter Notebook; a an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text [https://jupyter.org/].
+**JN** - Jupyter Notebook; an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text https://jupyter.org/.
 
 **Knowledge** Map - the graphical representation of the datasets, combinators, and concepts 
 

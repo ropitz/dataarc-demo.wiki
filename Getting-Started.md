@@ -1,7 +1,3 @@
-# User Workflow Diagram
-
-https://app.lucidchart.com/documents/view/dd77c506-ef38-42bb-896b-807e65f3ddaa
-
 # Concept Map Overview
 - Dataset overview
     * The full list of current datasets is included here: https://github.com/ropitz/experiments/tree/master/data

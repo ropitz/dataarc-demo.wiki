@@ -7,6 +7,8 @@ To add a dataset to the visualization tool, **you will need to be signed into yo
 1. Navigate to [https://github.com/ropitz/experiments].
 2. Fork the repository. Click the **Fork** button at the top right of the screen
 
+[[ images/ForkButton.png ]]
+
 3. You may be prompted to choose a **location for the fork**. You will likely want to choose your favored personal account - work, school, other, etc. If you have only one space available to fork this repository, you may not see the prompt.
 4. You will be **redirected** to a new GitHub repository URL in your user space. 
 
@@ -15,6 +17,8 @@ https://github.com/[user name here]/experiments>
 ```
  
 5. Click on the **data folder**.
+
+[[ images/DataFolder.png ]]
 	
 6. From here, you can choose to add your data set as a whole JSON file, or add mapping(s) to the existing `dataarc_combinators.csv`. Jump to the detailed instructions for these options by following these links:
     1. Upload a JSON file
@@ -25,9 +29,13 @@ https://github.com/[user name here]/experiments>
 ## Upload a File
 1. Click on **Add file**, then **Upload files** in the drop down menu.
 
+[[ images/UploadFilesMenu.png ]]
+
 2. Use the upload interface to drag and drop, or browse your local files.
 3. Once files have been chosen, write a commit message. The first small box should contain a short description like “Adding my narwhal data”, while the larger box may contain a more expansive description. 
-5. Finish by clicking Commit changes. 
+4. Finish by clicking Commit changes. 
+
+[[ images/CommitChangesButton.png ]]
 
 Now your data is included in your fork!
 
@@ -37,6 +45,8 @@ These instructions will allow you to directly edit a comma-separated values (CSV
 1. From the **data** folder page on your GitHub fork, click on `dataarc_combinators.csv`.
 2. The file will open in your browser window.
 3. Click the **edit button** at the top right corner of the file contents box.
+
+[[ images/EditButton.png ]]
 
 4. Scroll to the bottom of the file
 5. Add a new line with data filled in for each of the fields in the file separated by a comma. The fields are in order as follows:
@@ -52,6 +62,8 @@ These instructions will allow you to directly edit a comma-separated values (CSV
 6. Save your changes. Add a short description as a commit message and (optionally) write a short description of the modification you included to the boxes at the bottom of the screen.
 7. Click **Commit changes** to save.
 
+[[ images/CommitChangesButton.png ]]
+
 Your combinator is now saved in your fork!
 
 ## Add a mapping with your favorite CSV editor
@@ -59,6 +71,8 @@ These instructions will guide you through the process of editing a comma-separat
 
 1. From the main page of your GitHub fork, click **Clone or download**.
 2. Click **Download zip**.
+
+[[ images/CloneDownload.png ]]
 
 3. Once your download is complete, **unzip it**. Most computers do this for you when you double click a zipped file to open it.
 Find the **experiments-master >> data >> dataarc_combinators.csv** file and open it with your favorite CSV editor (Google Sheets, Microsoft Excel, Numbers, or similar).
